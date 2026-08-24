@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+### 🌱 Open Source & Internal Contributions
+* **[Kiro Crew](https://github.com/kirodotdev/KiroCrew)** – Contributor to the open-source multi-agent framework (listed in the project's [Contributors](https://github.com/kirodotdev/KiroCrew/blob/main/README.md#contributors)).
+
 <!--
 **j20120307/j20120307** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
